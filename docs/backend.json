@@ -1,0 +1,57 @@
+
+{
+  "entities": {
+    "Trip": {
+      "title": "Trip",
+      "description": "A motorcycle ride log entry",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "distance": { "type": "number" },
+        "date": { "type": "string", "format": "date" },
+        "type": { "type": "string", "enum": ["Joyride", "Commute", "Touring", "Offroad"] }
+      },
+      "required": ["name", "distance", "date", "type"]
+    },
+    "BikeDocument": {
+      "title": "Bike Document",
+      "description": "Official documents like RC, Insurance, or PUC",
+      "type": "object",
+      "properties": {
+        "type": { "type": "string", "enum": ["RC", "Insurance", "PUC"] },
+        "expiryDate": { "type": "string", "format": "date" },
+        "imageUrl": { "type": "string" }
+      },
+      "required": ["type", "expiryDate"]
+    },
+    "FuelExpense": {
+      "title": "Fuel Expense",
+      "description": "Record of fuel purchase for cost-per-km tracking",
+      "type": "object",
+      "properties": {
+        "date": { "type": "string", "format": "date" },
+        "amount": { "type": "number" },
+        "liters": { "type": "number" },
+        "odometer": { "type": "number" }
+      },
+      "required": ["date", "amount", "liters", "odometer"]
+    }
+  },
+  "auth": {
+    "providers": ["google.com"]
+  },
+  "firestore": {
+    "/users/{userId}/trips": {
+      "schema": "Trip",
+      "description": "Collection of trips logged by the user"
+    },
+    "/users/{userId}/documents": {
+      "schema": "BikeDocument",
+      "description": "Collection of bike documents"
+    },
+    "/users/{userId}/fuelExpenses": {
+      "schema": "FuelExpense",
+      "description": "Collection of fuel expenses"
+    }
+  }
+}

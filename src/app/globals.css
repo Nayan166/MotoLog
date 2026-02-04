@@ -5,26 +5,26 @@
 
 @layer base {
   :root {
-    --background: 215 28% 17%;
+    --background: 215 28% 12%;
     --foreground: 210 40% 98%;
-    --card: 222 47% 11%;
+    --card: 222 47% 8%;
     --card-foreground: 210 40% 98%;
-    --popover: 222 47% 11%;
+    --popover: 222 47% 8%;
     --popover-foreground: 210 40% 98%;
-    --primary: 33 100% 50%;
+    --primary: 22 100% 50%; /* Electric Orange #FF5E00 */
     --primary-foreground: 210 40% 98%;
     --secondary: 217 32% 17%;
     --secondary-foreground: 210 40% 98%;
     --muted: 217 32% 17%;
     --muted-foreground: 215 20.2% 65.1%;
-    --accent: 33 100% 50%;
+    --accent: 22 100% 50%;
     --accent-foreground: 210 40% 98%;
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 210 40% 98%;
     --border: 217 32% 17%;
     --input: 217 32% 17%;
-    --ring: 33 100% 50%;
-    --radius: 0.75rem;
+    --ring: 22 100% 50%;
+    --radius: 1rem;
   }
 }
 
@@ -38,9 +38,13 @@
 }
 
 .glass-card {
-  @apply bg-white/5 backdrop-blur-md border border-white/10 shadow-xl;
+  @apply bg-white/[0.03] backdrop-blur-md border border-white/[0.05] shadow-2xl;
 }
 
 .orange-gradient {
-  background: linear-gradient(135deg, #FF8C00 0%, #FF4500 100%);
+  background: linear-gradient(135deg, #FF5E00 0%, #FF8C00 100%);
+}
+
+.upi-button {
+  background: linear-gradient(90deg, #1f4294 0%, #3e81db 100%);
 }
