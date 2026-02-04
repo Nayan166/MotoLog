@@ -1,30 +1,29 @@
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
   :root {
-    --background: 215 28% 12%;
-    --foreground: 210 40% 98%;
-    --card: 222 47% 8%;
-    --card-foreground: 210 40% 98%;
-    --popover: 222 47% 8%;
-    --popover-foreground: 210 40% 98%;
-    --primary: 22 100% 50%; /* Electric Orange #FF5E00 */
-    --primary-foreground: 210 40% 98%;
-    --secondary: 217 32% 17%;
-    --secondary-foreground: 210 40% 98%;
-    --muted: 217 32% 17%;
-    --muted-foreground: 215 20.2% 65.1%;
-    --accent: 22 100% 50%;
-    --accent-foreground: 210 40% 98%;
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 210 40% 98%;
-    --border: 217 32% 17%;
-    --input: 217 32% 17%;
-    --ring: 22 100% 50%;
-    --radius: 1rem;
+    --background: 0 0% 10%; /* Asphalt Black #1A1A1A */
+    --foreground: 0 0% 96%; /* Pearl Glare White #F5F5F5 */
+    --card: 0 0% 12%;
+    --card-foreground: 0 0% 96%;
+    --popover: 0 0% 12%;
+    --popover-foreground: 0 0% 96%;
+    --primary: 355 100% 41%; /* Grand Prix Red #D10011 */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 208 100% 30%; /* Bright Blue #00529B */
+    --secondary-foreground: 0 0% 100%;
+    --muted: 0 0% 20%;
+    --muted-foreground: 0 0% 70%;
+    --accent: 208 100% 30%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 96%;
+    --border: 0 0% 20%;
+    --input: 0 0% 20%;
+    --ring: 355 100% 41%;
+    --radius: 0.75rem;
   }
 }
 
@@ -38,13 +37,13 @@
 }
 
 .glass-card {
-  @apply bg-white/[0.03] backdrop-blur-md border border-white/[0.05] shadow-2xl;
+  @apply bg-white/[0.02] backdrop-blur-md border border-white/[0.05] shadow-xl;
 }
 
-.orange-gradient {
-  background: linear-gradient(135deg, #FF5E00 0%, #FF8C00 100%);
+.hrc-gradient-red {
+  background: linear-gradient(135deg, #D10011 0%, #A3000D 100%);
 }
 
-.upi-button {
-  background: linear-gradient(90deg, #1f4294 0%, #3e81db 100%);
+.hrc-blue-glow {
+  box-shadow: 0 0 15px rgba(0, 82, 155, 0.3);
 }
